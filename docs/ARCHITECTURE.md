@@ -72,3 +72,14 @@ Every message and registry entry records three distinct fields:
 - Sensitive documents (legal, medical, financial) are excluded from the
   shared environment until Stage 3 access controls are verified.
 - The registry is append-and-supersede: history is never rewritten.
+
+## Implementation status (Nov 11, 2026)
+
+Built and tested: `bot/monday_bot.py` (full behavior — provenance,
+registry-aware prompting, guardrail ledger, OpenAI call, Slack posting),
+`azure/function/function_app.py` (Slack Events receiver with signature
+verification and dedupe + the Monday task endpoint; turn-taking enforced
+in `route()`), `slack/manifest.json` (least-privilege scopes),
+`.github/workflows/deploy-function.yml` (package assembly + deploy), and
+`tests/test_clown_car.py` (13 tests, all passing). Not yet done: the
+credential steps in `docs/RUNBOOK.md`, which only the Director can perform.
