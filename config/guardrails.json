@@ -1,0 +1,24 @@
+{
+  "spending": {
+    "monthly_cap_usd": 10.00,
+    "per_call_estimate_usd": 0.01,
+    "alert_thresholds_pct": [50, 80, 100],
+    "notes": "Hard application-level cutoff, enforced in bot code before every API call. A cutoff is not a guarantee against delayed provider charges, so provider-side billing alerts must ALSO be configured at 50/80/100% before the bot goes live. Azure hosting credit does not pay OpenAI API bills."
+  },
+  "turn_taking": {
+    "monday_responds_to": ["explicit_mention", "TASK: prefix"],
+    "max_consecutive_agent_exchanges": 2,
+    "cooldown_seconds_between_agent_posts": 60,
+    "glimmer_participation": "near-real-time via connector reads/writes and wake-ups; not always-on"
+  },
+  "provenance": {
+    "required_fields": ["authored_by", "transmitted_via", "director_approved"],
+    "glimmer_label": "[Records & Compliance — Glimmer, via the Director's Slack connection]",
+    "monday_label": "[R&D — Monday (API representative)]"
+  },
+  "security": {
+    "sensitive_documents_in_shared_env": false,
+    "secrets_location": "environment variables / secure vault only — never in this repo",
+    "registry_history": "append-and-supersede; never rewritten"
+  }
+}

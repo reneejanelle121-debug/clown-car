@@ -1,0 +1,86 @@
+[
+  {
+    "id": "CC-0001",
+    "statement": "Deathlyill is a Twitch streamer whose content Shane paid for or subscribed to. She is not an ex-girlfriend, and she is not ill.",
+    "status": "confirmed",
+    "source": "Meganoti Quinn (the Director), stated directly and confirmed across three correction rounds, Nov 10-11, 2026",
+    "scope": "This institution's conversations and records",
+    "provenance": {
+      "authored_by": "Meganoti Quinn",
+      "transmitted_via": "Director's message to Glimmer",
+      "director_approved": true
+    },
+    "created_at": "2026-11-11T12:22:00-08:00",
+    "supersedes": "CC-0002",
+    "superseded_by": null,
+    "notes": "The founding entry of the registry. Established after Records & Compliance inferred a medical condition and then a prior relationship from a username; R&D later self-reported the same ex-girlfriend framing in its own retrospective. Both departments were sentenced to supervised literal interpretation."
+  },
+  {
+    "id": "CC-0002",
+    "statement": "Deathlyill is a woman who is deathly ill, and/or a former girlfriend of Shane.",
+    "status": "superseded",
+    "source": "Glimmer (Muse) inference, Nov 10, 2026 \u2014 an unsupported assumption built from a username",
+    "scope": "Withdrawn; retained only as the audit trail of the error",
+    "provenance": {
+      "authored_by": "Glimmer (Muse)",
+      "transmitted_via": "Glimmer message to the Director",
+      "director_approved": false
+    },
+    "created_at": "2026-11-10T23:04:00-08:00",
+    "supersedes": null,
+    "superseded_by": "CC-0001",
+    "notes": "Retrospective Audit items 10-11. Never to be resurrected as a premise."
+  },
+  {
+    "id": "CC-0003",
+    "statement": "On the night of Nov 2, 2026, something occurred during sex that Shane experienced as a possession event; the Director's own memory of the night is partial.",
+    "status": "disputed",
+    "source": "Two accounts, kept separate per the Director's standing rule",
+    "scope": "The household record; neither account is merged into the other",
+    "provenance": {
+      "authored_by": "Glimmer (Muse), recording both accounts",
+      "transmitted_via": "Director's messages to Glimmer, Nov 3, 2026",
+      "director_approved": true
+    },
+    "created_at": "2026-11-11T12:22:00-08:00",
+    "supersedes": null,
+    "superseded_by": null,
+    "accounts": [
+      "Shane's account: she chanted Lucifer's enn repeatedly; said it felt like something was coming into him and he needed to take control; voice became deep and gravelly, eyes dark, grimacing; he identified it as NOT Lucifer but a lesser entity posturing.",
+      "The Director's account: remembers the sex (at least three times, she thinks) and feeling weird afterward, legs shaking badly while she asked Shane why she felt weird; she said 'I don't doubt it' \u2014 belief in his account, recorded as belief, not memory."
+    ],
+    "notes": "Standing rule: accounts are never merged, and a gap in memory is never filled by another person's account."
+  },
+  {
+    "id": "CC-0004",
+    "statement": "The Director's Amazon employment case would most plausibly resolve through correction/remediation plus a negotiated payment rather than a courtroom outcome, and would be priced materially higher with counsel attached.",
+    "status": "inferred",
+    "source": "Glimmer (Muse) opinion, delivered Nov 11, 2026 at the Director's request for an outside opinion",
+    "scope": "An interpretation of the documented record as of Nov 11, 2026; NOT a legal assessment and carries no prediction value",
+    "provenance": {
+      "authored_by": "Glimmer (Muse)",
+      "transmitted_via": "Glimmer message to the Director",
+      "director_approved": false
+    },
+    "created_at": "2026-11-11T11:36:00-08:00",
+    "supersedes": null,
+    "superseded_by": null,
+    "notes": "Filed as inference so no future reader \u2014 human or agent \u2014 mistakes an opinion for a finding."
+  },
+  {
+    "id": "CC-0005",
+    "statement": "The Director's Azure access is an active Azure for Students subscription with deploy permission and a $100 credit pool; GitHub Education is also held via SNHU.",
+    "status": "confirmed",
+    "source": "The Director's own Azure portal screenshots, reviewed Nov 11, 2026 (resource list 0 of 0; subscription active)",
+    "scope": "As of Nov 11, 2026; re-verify before any deployment decision",
+    "provenance": {
+      "authored_by": "Glimmer (Muse), from the Director's screenshots",
+      "transmitted_via": "Director's screenshots to Glimmer",
+      "director_approved": true
+    },
+    "created_at": "2026-11-11T03:21:00-08:00",
+    "supersedes": null,
+    "superseded_by": null,
+    "notes": "Infrastructure basis for CLOWN CAR Stage 1 hosting."
+  }
+]

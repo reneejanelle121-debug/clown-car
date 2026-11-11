@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CLOWN CAR registry entry",
+  "type": "object",
+  "required": [
+    "id",
+    "statement",
+    "status",
+    "source",
+    "scope",
+    "provenance",
+    "created_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^CC-[0-9]{4}$"
+    },
+    "statement": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "confirmed",
+        "disputed",
+        "inferred",
+        "superseded"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "description": "Identified source of the claim (a person, a document, an audit)."
+    },
+    "scope": {
+      "type": "string",
+      "description": "Where this claim holds (e.g. 'this institution's conversations')."
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "authored_by",
+        "transmitted_via",
+        "director_approved"
+      ],
+      "properties": {
+        "authored_by": {
+          "type": "string"
+        },
+        "transmitted_via": {
+          "type": "string"
+        },
+        "director_approved": {
+          "type": "boolean"
+        }
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "supersedes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "superseded_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "accounts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "For disputed entries: each account, kept separate and unmerged."
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

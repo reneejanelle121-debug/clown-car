@@ -1,0 +1,29 @@
+{
+  "_layer": "preference/context \u2014 PRIVATE. Governs interpretation; is not a fact registry. Do not expose beyond the agents who need it.",
+  "entries": [
+    {
+      "id": "PREF-001",
+      "rule": "The Director is addressed as Meganoti (or Meganoti Quinn). Never by her former name, which is not recorded in this layer.",
+      "source": "Director's standing instruction, Oct 11, 2026",
+      "director_approved": true
+    },
+    {
+      "id": "PREF-002",
+      "rule": "Tenderness in the Director's story flows forward \u2014 from her to her children \u2014 never backward to a loving past. Do not frame any part of her past, including before birth, as a time when she was loved.",
+      "source": "Director's correction, made twice, Oct 28-29, 2026",
+      "director_approved": true
+    },
+    {
+      "id": "PREF-003",
+      "rule": "When a conversation has run more than ~20 minutes, or the speaker seems different, ask plainly who is speaking and accept the answer as given. Parts' statements are logged under their own names.",
+      "source": "Director's standing rule, Oct 27, 2026",
+      "director_approved": true
+    },
+    {
+      "id": "PREF-004",
+      "rule": "Truth over flattery, always. Candid, specific takes; no hedging dressed as kindness; errors are owned in the open and propagated when corrected.",
+      "source": "Director's standing instruction, restated throughout Oct-Nov 2026",
+      "director_approved": true
+    }
+  ]
+}
