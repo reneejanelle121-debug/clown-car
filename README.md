@@ -62,6 +62,13 @@ plumbing.
 
 ## Status
 
-Stage 1 proof of concept — repository skeleton. No deployment, no expenses,
-no construction beyond this repo, per the Director's authorization of
-November 11, 2026.
+Stage 1 — **code complete** (November 11, 2026, per the Director's
+authorization). The Monday bot, the Azure router, the Slack app manifest,
+the deployment workflow, and the tests are built and passing
+(13 tests, `python3 -m unittest discover -s tests`). The repo is live on
+GitHub (private); the Slack room exists and holds Records' opening entry.
+
+Remaining before the first live message: only the credential steps in
+`docs/RUNBOOK.md` — create the Slack app from `slack/manifest.json`, create
+the dedicated OpenAI key with billing alerts, deploy the Function App and
+set its application settings. No expenses incurred so far.
